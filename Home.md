@@ -1,6 +1,6 @@
 Welcome to the Stargate-Phoenix wiki!
 
-Player Characters
+[Player Characters](https://github.com/kaseido/Stargate-Phoenix/wiki/Player-Characters)
 
 Phoenix Base
 
