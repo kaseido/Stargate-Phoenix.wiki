@@ -10,6 +10,6 @@ Allies
 
 Enemies
 
-Canon/Worldbuilding
+[Canon/Worldbuilding](https://github.com/kaseido/Stargate-Phoenix/wiki/Canon-Worldbuilding)
 
 
