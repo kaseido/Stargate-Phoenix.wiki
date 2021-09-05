@@ -1,3 +1,7 @@
+## The Game Manual
+
+The game manual default characters and NPCs do not exist. 
+
 ## Stargate Canon
 
 * The campaign starts on July 4, 2002, during [Stargate SG-1 Season 6](https://stargate.fandom.com/wiki/SG-1_Season_6).
