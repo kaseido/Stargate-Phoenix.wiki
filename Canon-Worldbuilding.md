@@ -10,7 +10,7 @@ The game manual default characters and NPCs do not exist.
 
 
 ## MCU Canon
-* All MCU canon up through 2002 holds unless otherwise stated
+* All MCU canon up through 2002 holds unless otherwise stated (yes, this means there are two sets of Asgardians!)
 
 ## Campaign Canon
 * Alexander Pierce is SHIELD Director. He's planning on stepping down in 2004, to take a Cabinet job in an expected administration open to his influence, and is grooming Nick Fury to replace him. So, a two-year tour of duty as head of a significant civilian/military/allied facility (far, far from the Pentagon) will give him needed exposure and flag officer level/ agency directorship experience.  
