@@ -1,1 +1,1 @@
-## [Liora Shepherd](https://github.com/kaseido/Stargate-Phoenix/wiki/Liora-Shepherd)
+## [Liora Shepard](https://github.com/kaseido/Stargate-Phoenix/wiki/Liora-Shepard)
