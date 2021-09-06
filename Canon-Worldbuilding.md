@@ -1,6 +1,6 @@
 ## The Game Manual
 
-The game manual default characters and NPCs do not exist. 
+The game manual default characters, NPCs, and worldbuilding do not exist. 
 
 ## Stargate Canon
 
