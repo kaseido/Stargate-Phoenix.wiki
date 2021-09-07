@@ -6,8 +6,7 @@
 ### Command Structure
 
 {| class="wikitable"
-!colspan="6"
-|Director Nicholas J. Fury (Col., USA, Ret.)
+!colspan="6"|Director Nicholas J. Fury (Col., USA, Ret.)
 |-
 | Phoenix Squadron CO	
 (notionally 331st Special Operations Squadron “Phoenix”)
