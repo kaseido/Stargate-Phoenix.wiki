@@ -6,7 +6,7 @@ Nicholas J. Fury (Col., USA, Ret.)
 Lt Col Daniel J. Santoro, USAF 
 ## Chief Scientist
 ### Ashurbanipal Archive
-Archivist Weylar
+Archivist Wey'lar
 ## Chair, Haven Council
 Ambassador Ashlee Kelly
 ## Director, HOME
