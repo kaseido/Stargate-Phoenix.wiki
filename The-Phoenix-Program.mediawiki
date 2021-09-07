@@ -6,6 +6,7 @@
 ### Command Structure
 
 {| class="wikitable"
+!colspan="6"|Shopping List
 | Orange
 | Apple
 | style="text-align:right;" | 12,333.00
