@@ -2,7 +2,7 @@ Welcome to the Stargate-Phoenix wiki!
 
 [Player Characters](https://github.com/kaseido/Stargate-Phoenix/wiki/Player-Characters)
 
-The Phoenix Program
+[The Phoenix Program](https://github.com/kaseido/Stargate-Phoenix/wiki/The-Phoenix-Program)
 
 Stargate Command 
 
