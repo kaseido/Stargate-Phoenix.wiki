@@ -3,7 +3,7 @@
 Lt Col Daniel J. Santoro, USAF 
 
 ## Squadron Medical Team
-CAPT Maxine McIntosh
+CAPT Maxine McIntosh, CMO
 
 Nurses Robert M. Heil, Sherry Lockhart, Diane Stroble, David Johnson, Donna
 Hornberger
