@@ -1,5 +1,5 @@
 (notionally 331st Special Operations Squadron “Phoenix”)
-### Commanding Officer
+# Commanding Officer
 Lt Col Daniel J. Santoro, USAF 
 
 ## Marine Company
