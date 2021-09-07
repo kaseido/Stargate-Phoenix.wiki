@@ -14,13 +14,7 @@
 Lt Col Daniel J. Santoro, USAF (O-5 age 37
 
 | Chief Scientist
-| style="text-align:right;" | 12,333.00
+| style="text-align:right;" | Chair, Haven Council
 |-
-| Bread
-| Pie
-| style="text-align:right;" | 500.00
-|-
-| Butter
-| Ice cream
-| style="text-align:right;" | 1.00
+
 |}
