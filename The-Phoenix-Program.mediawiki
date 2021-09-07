@@ -6,6 +6,7 @@
 ### Command Structure
 
 {| class="wikitable"
+!colspan="6"
 |Director Nicholas J. Fury (Col., USA, Ret.)
 |-
 | Phoenix Squadron CO	
@@ -14,7 +15,7 @@
 Lt Col Daniel J. Santoro, USAF (O-5 age 37
 
 | Chief Scientist
-| style="text-align:right;" | Chair, Haven Council
+| Chair, Haven Council
 |-
 
 |}
