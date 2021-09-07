@@ -6,7 +6,9 @@
 ### Command Structure
 
 {| class="wikitable"
-!colspan="6"|Shopping List
+!colspan="6"|Director
+Nicholas J. Fury (Col., USA, Ret.)
+
 |-
 | Orange
 | Apple
