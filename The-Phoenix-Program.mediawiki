@@ -7,9 +7,7 @@
 
 {| class="wikitable"
 !colspan="6"|Director
-
-Nicholas J. Fury (Col., USA, Ret.)
-
+| Nicholas J. Fury (Col., USA, Ret.)
 |-
 | Orange
 | Apple
