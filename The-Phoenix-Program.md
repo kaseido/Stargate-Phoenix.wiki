@@ -1,6 +1,6 @@
 # Structure
 ## Director
-Nicholas J. Fury (Col., USA, Ret.) age 52
+Nicholas J. Fury (Col., USA, Ret.)
 
 ### Phoenix Squadron CO/ Phoenix Base CO
 Lt Col Daniel J. Santoro, USAF 
