@@ -1,9 +1,4 @@
-### Elenents
-## The Phoenix Program
-## Phoenix Base
-## Haven
-
-### Command Structure
+Command Structure
 
 {| class="wikitable"
 !colspan="6"|Director Nicholas J. Fury (Col., USA, Ret.)
