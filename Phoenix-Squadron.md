@@ -18,7 +18,7 @@ Gunnery Sergeant Joseph J. Wingo
 ### 1 UAV Platoon
 LT Breanna Howe
 
-### Squadron Medical Team
+### Company Medical Team
 CAPT Maxine McIntosh, CMO
 
 Nurses Robert M. Heil, Sherry Lockhart, Diane Stroble, David Johnson, Donna
@@ -32,6 +32,17 @@ MSgt Travis Rayfield
 CAPT Nelson D. Rouleau, Jr. 
 
 CAPT Paul J. Ferguson
+
+## USAF Security Forces platoon (Haven Cops)
+
+CAPT Michelle Tarkowski
+
+## Naval Mobile Construction Battalion 1 detachment (company-size)
+
+LT (0-3) Sang Kim
+
+PO1 Willie L. Cooper
+
 
 ## Jaffa Company
 Teshul’ca
