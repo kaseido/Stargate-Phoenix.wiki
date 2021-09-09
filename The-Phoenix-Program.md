@@ -1,5 +1,5 @@
 # Structure
-#Director
+# Director
 Nicholas J. Fury (Col., USA, Ret.)
 
 ## SG Teams
