@@ -2,12 +2,6 @@
 # Commanding Officer
 Lt Col Daniel J. Santoro, USAF 
 
-## Squadron Medical Team
-CAPT Maxine McIntosh, CMO
-
-Nurses Robert M. Heil, Sherry Lockhart, Diane Stroble, David Johnson, Donna
-Hornberger
-
 ## Marine Company
 MAJ James M. Bricken IV, CO 
 
@@ -22,7 +16,13 @@ CAPT Derek Oakley
 Gunnery Sergeant Joseph J. Wingo
 
 ### 1 UAV Platoon
+LT Breanna Howe
 
+### Squadron Medical Team
+CAPT Maxine McIntosh, CMO
+
+Nurses Robert M. Heil, Sherry Lockhart, Diane Stroble, David Johnson, Donna
+Hornberger
 
 ## X-302 Flight
 CAPT Melissa Nielson 
@@ -34,3 +34,4 @@ CAPT Nelson D. Rouleau, Jr.
 CAPT Paul J. Ferguson
 
 ## Jaffa Company
+Teshul’ca
