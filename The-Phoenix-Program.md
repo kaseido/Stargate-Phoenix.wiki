@@ -12,7 +12,7 @@ Sonequa of the House of the Stars
 Archivist Wey'lar
 ## Chair, Haven Council
 Sulo/Tolii
-## Haven Hospital
+## The Daniel Jackson Memorial Hospital
 Tanyth of the House of Life
 
 ## Director, HOME
