@@ -2,6 +2,10 @@
 # Director
 Nicholas J. Fury (Col., USA, Ret.)
 
+Aide: Henry ("Chip") Haney, Jr.
+
+Fury's Chief of Staff, out of political necessity. Former staffer to Senator Kinsey. Fury doesn't trust him with the keys to the janitorial supply. 
+
 ## SG Teams
 
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) CO/ Phoenix Base CO
