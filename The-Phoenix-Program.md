@@ -15,6 +15,8 @@ Background in Special Forces, but Big Air Force by temperament. God, Country, an
 
 Exceptionally intelligent. Fluent in Japanese, Korean, Vietnamese, and Mandarin. PhD from UC San Diego in politial science, thesis on Chinese/Vietnamese economic relations. 
 
+Avid surfer. 
+
 ## Chief Scientist
 Sonequa of the House of the Stars
 ### Ashurbanipal Archive
