@@ -1,0 +1,17 @@
+# Items
+
+### M-16 Rifle
+
+Standard US military assault rifle. 
+Military use only, unless you can _really_ convince Fury and Stargate Command. 
+3d6 Piercing Damage | 550/3600 Range | 30 round standard magazine
+
+### M-229 Light Machine Gun
+
+Light Machine Gun/Squad Automatic Weapon (SAW)
+_Totally_ only for use by the Marines. 
+4d6 Piercing Damage | 700/3600 Range | 100 round standard belt
+
+
+
+# Rules
