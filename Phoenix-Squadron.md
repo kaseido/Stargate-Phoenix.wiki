@@ -17,9 +17,13 @@ Gunnery Sergeant Joseph J. Wingo
 
 * Fire Team Echo
 SGT Hakeem Williams
+
 SGT Elijah Arsenaux
+
 SGT Caleb Warren
+
 SGT Levi Colton
+
 
 ### 1 UAV Platoon
 LT Breanna Howe
