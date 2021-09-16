@@ -28,13 +28,13 @@ Nurses Robert M. Heil, Sherry Lockhart, Diane Stroble, David Johnson, Donna
 Hornberger
 
 ## X-302 Flight
-CAPT Melissa Nielson 
+CAPT Melissa Nielson ("Neutron")
 
 MSgt Travis Rayfield
 ### Pilots
-CAPT Nelson D. Rouleau, Jr. 
+CAPT Nelson D. Rouleau, Jr. ("Casino")
 
-CAPT Paul J. Ferguson
+CAPT Paul J. Ferguson ("Rubicon")
 
 ## USAF Security Forces platoon (Haven Cops)
 
