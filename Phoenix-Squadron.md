@@ -1,6 +1,6 @@
 (notionally 331st Special Operations Squadron “Phoenix”)
 # Commanding Officer
-Lt Col Daniel J. Santoro, USAF 
+Lt Col Daniel J. Santoro, USAF ("Point Break")
 
 ## Marine Company
 MAJ James M. Bricken IV, CO 
