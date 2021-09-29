@@ -8,6 +8,14 @@ Fury's Chief of Staff, out of political necessity. Former staffer to Senator Kin
 
 ## SG Teams
 
+### Phoenix-1
+Per canon.
+
+### Phoenix-2
+
+### Phoenix-3
+There is no Phoenix-3. 
+
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) CO/ Phoenix Base CO
 Lt Col Daniel J. Santoro, USAF 
 
