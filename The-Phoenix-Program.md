@@ -11,7 +11,7 @@ Fury's Chief of Staff, out of political necessity. Former staffer to Senator Kin
 ### Phoenix-1
 Per canon.
 
-### Phoenix-2
+### [Phoenix-2](https://github.com/kaseido/Stargate-Phoenix/wiki/Player-Characters)
 
 ### Phoenix-3
 There is no Phoenix-3. 
