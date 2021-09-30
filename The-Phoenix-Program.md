@@ -13,8 +13,16 @@ Per canon.
 
 ### [Phoenix-2](https://github.com/kaseido/Stargate-Phoenix/wiki/Player-Characters)
 
-### Phoenix-3
-There is no Phoenix-3. 
+### Other Teams 
+P3              There is no P-3
+P4		Russian/Exploration
+P5		Biomedical
+P6		Engineering/Technology
+P7		Planetary Survey
+P8		European/Planetary Survey
+P9		Civil/Heavy Engineering
+P10		Archaeology/Linguistics
+
 
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) CO/ Phoenix Base CO
 Lt Col Daniel J. Santoro, USAF 
