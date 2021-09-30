@@ -15,13 +15,21 @@ Per canon.
 
 ### Other Teams 
 P3              There is no P-3
+
 P4		Russian/Exploration
+
 P5		Biomedical
+
 P6		Engineering/Technology
+
 P7		Planetary Survey
+
 P8		European/Planetary Survey
+
 P9		Civil/Heavy Engineering
+
 P10		Archaeology/Linguistics
+
 
 
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) CO/ Phoenix Base CO
