@@ -1,5 +1,5 @@
 # Chair
-### Sulo/Tolii, Tok'ra
+* Sulo/Tolii, Tok'ra
 
 ## Members
 * Dr. Susanna Kallig, Tau'ri
