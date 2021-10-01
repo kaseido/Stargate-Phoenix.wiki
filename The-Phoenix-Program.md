@@ -32,8 +32,9 @@ P10		Archaeology/Linguistics
 
 
 
-## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) CO/ Phoenix Base CO
-Lt Col Daniel J. Santoro, USAF 
+## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) 
+### CO/ Phoenix Base CO
+* Lt Col Daniel J. Santoro, USAF 
 
 Background in Special Forces, but Big Air Force by temperament. God, Country, and The Regs, not in that order.
 
@@ -45,11 +46,13 @@ Avid surfer.
 
 
 ## Haven Council
-* Chair, Haven Council
-Sulo/Tolii
+### Chair, Haven Council
+* Sulo/Tolii
 
 ## The Daniel Jackson Memorial Hospital
+### Director
 Tanyth of the House of Life
 
-## Director, HOME
-A'bebe
+## HOME
+### Director
+* A'bebe
