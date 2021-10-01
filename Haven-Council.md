@@ -6,3 +6,4 @@
 * Hatana of the House of Stars, Aturen
 * Ry'anne, Jaffa
 * Raktor, Unas
+* Sulo/Tolii, Tok'ra
