@@ -1,6 +1,7 @@
 ## The Game Manual
 
 * All mechanics and equipment apply. 
+* The NPCs, other than General Generic, at least potentially exist. 
 * The Stargate is *not* underground, nor does it have a dialing computer instead of the perfectly good Ancient DHD _just sitting there_. (Just mention that to Nick Fury: he's been learning to curse the stupidity of the Air Force in three new languages)
 
 * Phoenix Base/Haven is a civilian operation. The buck stops with Nick Fury, who reports to the US Secretary of State (Madeleine Albright: they get along tremendously). This is a significant departure from much of the worldbuilding in the manual, which assumes a clone of Stargate Command. Think Atlantis much more than SG-1. 
