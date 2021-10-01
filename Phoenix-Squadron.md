@@ -2,6 +2,13 @@
 # Commanding Officer
 Lt Col Daniel J. Santoro, USAF ("Point Break")
 
+
+Background in Special Forces, but Big Air Force by temperament. God, Country, and The Regs, not in that order.
+
+Exceptionally intelligent. Fluent in Japanese, Korean, Vietnamese, and Mandarin. PhD from UC San Diego in politial science, thesis on Chinese/Vietnamese economic relations. 
+
+Avid surfer. 
+
 ## Marine Company
 MAJ James M. Bricken IV, CO 
 
