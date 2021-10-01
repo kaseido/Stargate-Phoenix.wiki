@@ -10,7 +10,7 @@
 
 * The campaign starts on February 1, 2003, during [Stargate SG-1 Season 6](https://stargate.fandom.com/wiki/SG-1_Season_6), after the events of Ep. 617, "Disclosure." 
 
-* We break from canon at Season 5, Ep. 515, "Summit." There is no Anubis. In 515-517, all actions attributed to Anubis were committed by Osiris. Anubis's energy weapon in 601-602 never existed. 
+* We break from canon at Season 5, Ep. 515, "Summit." There is no Anubis. In 515-517, all actions attributed to Anubis were committed by Osiris. Anubis's energy weapon in 601-602 never existed. (this also means that 13 year old Ry'ac is _not_ a hotshot fighter pilot)
 
 ## MCU Canon
 * All MCU canon up through 2002 holds unless otherwise stated (yes, this means there are two sets of Asgardians!)
