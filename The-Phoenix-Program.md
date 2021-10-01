@@ -30,10 +30,8 @@ P9		Civil/Heavy Engineering
 P10		Archaeology/Linguistics
 
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) 
-### CO/ Phoenix Base CO
-* Lt Col Daniel J. Santoro, USAF 
 
-## Phoenix Science
+## [Phoenix Science](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Science)
 
 
 ## Haven Council
