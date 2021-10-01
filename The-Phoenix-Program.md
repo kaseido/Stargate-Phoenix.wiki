@@ -34,9 +34,8 @@ P10		Archaeology/Linguistics
 ## [Phoenix Science](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Science)
 
 
-## Haven Council
-### Chair, Haven Council
-* Sulo/Tolii
+## [Haven Council](https://github.com/kaseido/Stargate-Phoenix/wiki/Haven-Council)
+
 
 ## The Daniel Jackson Memorial Hospital
 ### Director
