@@ -16,7 +16,7 @@
 * All MCU canon up through 2002 holds unless otherwise stated (yes, this means there are two sets of Asgardians!)
 
 ## Campaign Canon
-* The US President is Bill Clinton, serving his second term, after two terms of GHW Bush. 
+* The US President is Bill Clinton, serving his second term, after two terms of GHW Bush. (he was re-elected as the Gulf War was still under way, see below)
 * Alexander Pierce is SHIELD Director. He's planning on stepping down in 2005, to take a Cabinet job in an expected administration open to his influence, and is grooming Nick Fury to replace him. So, a two-year tour of duty as head of a significant civilian/military/allied facility (far, far from the Pentagon) will give him needed exposure and flag officer level/ agency directorship experience.  
 * In 1995, Carol Danvers (ex-USAF) defended the Earth against a Kree attack.
 * In 1997, the Stargate Program was reactivated after an attack through the gate by the System Lord Apophis. 
