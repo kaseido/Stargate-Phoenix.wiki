@@ -1,6 +1,6 @@
 (notionally 331st Special Operations Squadron “Phoenix”)
 # Commanding Officer
-Lt Col Daniel J. Santoro, USAF ("Point Break")
+### Lt Col Daniel J. Santoro, USAF ("Point Break")
 
 
 Background in Special Forces, but Big Air Force by temperament. God, Country, and The Regs, not in that order.
@@ -10,7 +10,7 @@ Exceptionally intelligent. Fluent in Japanese, Korean, Vietnamese, and Mandarin.
 Avid surfer. 
 
 ## Marine Company
-MAJ James M. Bricken IV, CO 
+### MAJ James M. Bricken IV, CO 
 
 CAPT Reynaldo Martinez, XO
  
