@@ -8,6 +8,8 @@
 * Zenna Valk, Pangaran
 
 ## Biomedicine
+### Genetics
+* Druno, Tollan
 
 ## Physics
 
