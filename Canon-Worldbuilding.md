@@ -3,12 +3,13 @@
 * All mechanics and equipment apply. 
 * The Stargate is *not* underground, nor does it have a dialing computer instead of the perfectly good Ancient DHD _just sitting there_. (Just mention that to Nick Fury: he's been learning to curse the stupidity of the Air Force in three new languages)
 
-* Phoenix Base/Haven is a civilian operation. The buck stops with Nick Fury, who reports to the US Secretary of State. This is a significant departure from much of the worldbuilding in the manual, which assumes a clone of Stargate Command. Think Atlantis much more than SG-1. 
+* Phoenix Base/Haven is a civilian operation. The buck stops with Nick Fury, who reports to the US Secretary of State (Madeleine Albright: they get along tremendously). This is a significant departure from much of the worldbuilding in the manual, which assumes a clone of Stargate Command. Think Atlantis much more than SG-1. 
 
 ## Stargate Canon
 
-* The campaign starts on July 4, 2002, during [Stargate SG-1 Season 6](https://stargate.fandom.com/wiki/SG-1_Season_6).
-* Everything in the series through Season 6 is canon.
+* The campaign starts on February 1, 2003, during [Stargate SG-1 Season 6](https://stargate.fandom.com/wiki/SG-1_Season_6), after the events of Ep. 617, "Disclosure." 
+
+* We break from canon at Season 5, Ep. 515, "Summit." There is no Anubis. In 515-517, all actions attributed to Anubis were committed by Osiris. Anubis's energy weapon in 601-602 never existed. 
 
 ## MCU Canon
 * All MCU canon up through 2002 holds unless otherwise stated (yes, this means there are two sets of Asgardians!)
@@ -19,3 +20,4 @@
 * In 1995, Carol Danvers (ex-USAF) defended the Earth against a Kree attack.
 * In 1997, the Stargate Program was reactivated after an attack through the gate by the System Lord Apophis. 
 * The recently deployed [X-302 Hyperspace Fighter](https://stargate.fandom.com/wiki/X-302_hyperspace_fighter) is built on [Quadjet](https://marvelcinematicuniverse.fandom.com/wiki/Quadjet) technology as well as a reverse-engineered Death Glider. Maria Rambeau is program director/ chief test pilot at Edwards Air Force Base. 
+* The Gulf War was much more extensive in this timeline. This allows for, among other things, Star Trek's Eugenics War, if need be. 
