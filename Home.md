@@ -4,8 +4,6 @@ Welcome to the Stargate-Phoenix wiki!
 
 [The Phoenix Program](https://github.com/kaseido/Stargate-Phoenix/wiki/The-Phoenix-Program)
 
-Stargate Command 
-
 Allies
 
 Enemies
