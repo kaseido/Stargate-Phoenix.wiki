@@ -6,9 +6,9 @@ Allies
 
 Enemies
 
-[Canon/Worldbuilding](https://github.com/kaseido/Stargate-Phoenix/wiki/Canon-Worldbuilding)
+Plot(s)
 
-Plot
+[Canon/Worldbuilding](https://github.com/kaseido/Stargate-Phoenix/wiki/Canon-Worldbuilding)
 
 [Homebrew](https://github.com/kaseido/Stargate-Phoenix/wiki/Homebrew)
 
