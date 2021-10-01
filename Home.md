@@ -6,7 +6,7 @@ Allies
 
 Enemies
 
-Plot(s)
+Plots
 
 [Canon/Worldbuilding](https://github.com/kaseido/Stargate-Phoenix/wiki/Canon-Worldbuilding)
 
