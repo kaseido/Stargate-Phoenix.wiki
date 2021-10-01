@@ -1,8 +1,8 @@
 # Structure
 # Director
-Nicholas J. Fury (Col., USA, Ret.)
+* Nicholas J. Fury (Col., USA, Ret.)
 
-Aide: Henry ("Chip") Haney, Jr.
+* Aide: Henry ("Chip") Haney, Jr.
 
 Fury's Chief of Staff, out of political necessity. Former staffer to Senator Kinsey. Fury doesn't trust him with the keys to the janitorial supply. 
 
@@ -41,12 +41,13 @@ Exceptionally intelligent. Fluent in Japanese, Korean, Vietnamese, and Mandarin.
 
 Avid surfer. 
 
-## Chief Scientist
-Sonequa of the House of the Stars
-### Ashurbanipal Archive
-Archivist Wey'lar
-## Chair, Haven Council
+## Phoenix Science
+
+
+## Haven Council
+* Chair, Haven Council
 Sulo/Tolii
+
 ## The Daniel Jackson Memorial Hospital
 Tanyth of the House of Life
 
