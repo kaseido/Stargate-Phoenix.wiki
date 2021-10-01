@@ -1,5 +1,4 @@
-# Structure
-# Director
+## Director
 * Nicholas J. Fury (Col., USA, Ret.)
 
 * Aide: Henry ("Chip") Haney, Jr.
