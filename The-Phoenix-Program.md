@@ -29,17 +29,9 @@ P9		Civil/Heavy Engineering
 
 P10		Archaeology/Linguistics
 
-
-
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) 
 ### CO/ Phoenix Base CO
 * Lt Col Daniel J. Santoro, USAF 
-
-Background in Special Forces, but Big Air Force by temperament. God, Country, and The Regs, not in that order.
-
-Exceptionally intelligent. Fluent in Japanese, Korean, Vietnamese, and Mandarin. PhD from UC San Diego in politial science, thesis on Chinese/Vietnamese economic relations. 
-
-Avid surfer. 
 
 ## Phoenix Science
 
