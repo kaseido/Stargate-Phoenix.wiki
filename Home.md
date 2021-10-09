@@ -2,6 +2,8 @@
 
 [The Phoenix Program](https://github.com/kaseido/Stargate-Phoenix/wiki/The-Phoenix-Program)
 
+[Things to Do in Phoenix](https://github.com/kaseido/Stargate-Phoenix/wiki/Things-To-Do-In-Phoenix)
+
 Allies
 
 Enemies
