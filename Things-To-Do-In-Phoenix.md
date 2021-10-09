@@ -9,6 +9,7 @@ A few of the more squirelly or traditional Tok'ra live here, along with those sc
 ### The Ashurbanipal Strategic Historical Archive
 
 Wey'lar/Kurser, Director
+
 Lyssa Breton, Manager, Information Technologies
 
 ### The Theater
