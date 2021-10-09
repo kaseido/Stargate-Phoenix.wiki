@@ -60,7 +60,7 @@ Tollan-built, classrooms and lecture halls of various sizes around a fairly ster
 
 Don't let the Tollan name things either. 
 
-More intimate, with cushions instead of row seating. A much more diverse range of Tau'ri programming than the theater in the Mountain. After a Tok'ra discovery, Telenovela Tuesdays are packed. The Cimmerians and the Jaffa are partial to cop shows, so Thor's Days For Great Justice draw a good crowd. Whoevery booked Rom-Com Fridays hasn't been seen since Fury got word of it. He hasn't cancelled it, but there are a remarkable number of off-duty Haven Cops in attendance, just in case of cultural misunderstandings. 
+More intimate, with cushions instead of row seating. A much more diverse range of Tau'ri programming than the theater in the Mountain. After a Tok'ra discovery, Telenovela Tuesdays are packed. The Cimmerians and the Jaffa are partial to cop shows, so Thor's Days For Great Justice draw a good crowd. Whoever booked Rom-Com Fridays hasn't been seen since Fury got word of it. He hasn't cancelled it, but there are a remarkable number of off-duty Haven Cops in attendance, just in case of cultural misunderstandings. 
 
 # Around
 
