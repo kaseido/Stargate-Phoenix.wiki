@@ -6,6 +6,12 @@ Intended as a bomb shelter/redoubt, with room and supplies for all the refugees.
 
 A few of the more squirelly or traditional Tok'ra live here, along with those scientists who just want to roll out of a bunk into their labs. And Goose, though he's down at the airfield a fair bit too. 
 
+### The Theater
+
+Don't let scientists name things. It's a huge natural cavern, rigged with a widescreen projection system. There's a team working on holographic conversion of action movies, but they're not ready for prime time. 
+
+There's at least something playing most every evening, with MST3K marathons on Friday nights. 
+
 # Camp Glenn
 
 ### Base Housing
@@ -49,6 +55,12 @@ Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build 
 
 ### The Symposium
 Tollan-built, classrooms and lecture halls of various sizes around a fairly sterile plaza with a fountain. A permanent un-conference: anybody can sign up to give a talk or demonstration on anything. Super popular with the refugees, and the occasional Tok'ra. Nobody seems to come to the Tollan talks, even other Tollan. 
+
+### The Other Theater
+
+Don't let the Tollan name things either. 
+
+More intimate, with cushions instead of row seating. A much more diverse range of Tau'ri programming than the theater in the Mountain. After a Tok'ra discovery, Telenovela Tuesdays are packed. The Cimmerians and the Jaffa are partial to cop shows, so Thor's Days For Great Justice draw a good crowd. Whoevery booked Rom-Com Fridays hasn't been seen since Fury got word of it. He hasn't cancelled it, but there are a remarkable number of off-duty Haven Cops in attendance, just in case of cultural misunderstandings. 
 
 # Around
 
