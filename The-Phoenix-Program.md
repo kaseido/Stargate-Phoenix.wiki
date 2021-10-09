@@ -49,7 +49,7 @@ P11		Naval Operations: 1 SEAL, 1 US civilian construction/demolition, 2 French a
 
 P12		Cavalry: 2 Cimmerians, 2 Simkarans, 2 Russians
 
-			Hallbjorn Runolffson, Skorri Kjallakson, Terbish (F), Altani (F), Gennadi Iliarionovich Kaledin, Ofeliya Vasilievna Denisova
+			Tonna Kettildottir, Skorri Kjallakson, Terbish (F), Altani (F), Gennadi Iliarionovich Kaledin, Ofeliya Vasilievna Denisova
 
 
 ## [Phoenix Squadron](https://github.com/kaseido/Stargate-Phoenix/wiki/Phoenix-Squadron) 
