@@ -6,6 +6,11 @@ Intended as a bomb shelter/redoubt, with room and supplies for all the refugees.
 
 A few of the more squirelly or traditional Tok'ra live here, along with those scientists who just want to roll out of a bunk into their labs. And Goose, though he's down at the airfield a fair bit too. 
 
+### The Ashurbanipal Strategic Historical Archive
+
+Wey'lar/Kurser, Director
+Lyssa Breton, Manager, Information Technologies
+
 ### The Theater
 
 Don't let scientists name things. It's a huge natural cavern, rigged with a widescreen projection system. There's a team working on holographic conversion of action movies, but they're not ready for prime time. 
