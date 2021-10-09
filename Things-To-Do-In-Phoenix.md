@@ -28,7 +28,7 @@ There isn't one on the other side of the river: some of the Jaffa have expressed
 
 # Danvers Air Base
 
-The zoomies publicize the flight schedule: the X-302s always draw a good crowd. They lay on a good spread after the missions, too, and firmly deny there's a secret astronaut's-wings-only speakeasy. Though Senator Glenn and Colonel O'Neill did seem exceptionally chipper after their inspection visit... 
+The zoomies publicize the flight schedule: the X-302s always draw a good crowd. The airmen lay on a good spread after the missions, too, and firmly deny there's a secret astronaut's-wings-only speakeasy. Though Senator Glenn and Colonel O'Neill did seem exceptionally chipper after their inspection visit... 
 
 # Haven
 
