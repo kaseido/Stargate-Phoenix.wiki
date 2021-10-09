@@ -29,7 +29,7 @@ P6		Engineering/Technology: 3 Tollan, 1 Tok’ra
 
 P7		Exploration/Stealth Recon: 1 Cimmerian, 1 Abydonian, 1 Brit, 1 Jaffa
 
-	Gunnhild Isulfsdottir, Hamadi, Edgar Carleton de la Coueur, I’Devi
+	Gunnhild Isulfsdottir, Hamadi, Edgar Carleton de la Coeur, I’Devi
 
 P8		Planetary Survey: 1 French, 1 Land of Light, 1 Aturen, 1 Jaffa
 
