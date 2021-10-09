@@ -15,7 +15,7 @@ Per canon.
 ### Other Teams 
 P3              There is no P-3
 
-P4		Russian/Exploration: 1 Spetznaz, 1 Russian geophysicist, 1 Jaffa scout, 1 Abydonian
+P4		Exploration: 1 Spetznaz, 1 Russian geophysicist, 1 Jaffa scout, 1 Abydonian
 
 P5		Biomedical: 1 Aturen, 1 Tok’ra, 1 French doctor, 1 Welsh biotechnologist
 
