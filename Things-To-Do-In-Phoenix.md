@@ -39,7 +39,7 @@ Ever wanted to learn Mongolian horse-archery?
 There's a plan to evacuate key personnel and tech on horseback into the wilderness, rather than burrowing into the tunnels. And there's an unofficial scout cavalry that's been mapping the region. So, the stables are superbly stocked and maintained. 
 
 ### The Dancing Dolphin
-Argosian-run nightclub. _The_ hotspot for younger folks who aren't culturally insular. Fury even makes a point of stopping in for a beer occasionally, and "strongly encourages" PHX team members to go. 
+Argosian-run nightclub. _The_ hotspot for younger folks who aren't culturally insular. Fury even makes a point of stopping in for a beer occasionally, and "strongly encourages" P-team team members to go. Ourania from P-8 runs a karaoke night on Wednesdays, with prizes, usually won by the Simkarans.
 
 ### The One-Eyed Snake
 
