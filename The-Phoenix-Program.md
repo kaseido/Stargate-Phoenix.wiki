@@ -23,9 +23,9 @@ P5		Biomedical: 1 Aturen, 1 Pangaran, 1 French doctor, 1 Welsh biotechnologist
 
 			Vendula Nekvas, Marie-Francoise Suchet, Callum Wright, Lilifolia
 
-P6		Engineering/Technology: 3 Tollan, 1 Tok’ra 
+P6		Advanced Technology: 3 Tollan, 1 Tok’ra 
 
-			Semara/Jotanet, Kerec, Wyna, Telesen
+			Sekoro/Jotanet, Aconi, Wynna, Telesen
 
 P7		Exploration/Stealth Recon: 1 Cimmerian, 1 Abydonian, 1 Brit, 1 Jaffa
 
