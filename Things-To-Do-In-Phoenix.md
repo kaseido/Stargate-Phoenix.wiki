@@ -1,0 +1,39 @@
+# Camp Glenn
+
+### The Officers Club
+Tumbleweeds. 
+
+### The Firing Range
+Open 16 hours a day. There's a petition on a clipboard by the hearing protectors to add a third shift. There's a couple pages of signatures. First one seems to be "NICHOLAS J. FURY" 
+
+### The Enlisted Mess
+Strange, that there's no sailors or airmen eating with the Marines...
+
+# Danvers Air Base
+
+The zoomies publicize the flight schedule. The X-302s always draw a good crowd. They lay on a good spread after the missions, too, and firmly deny there's a secret astronaut's-wings-only speakeasy. Though Senator Glenn and Colonel O'Neill did seem exceptionally chipper after their inspection visit... 
+
+# Haven
+
+### The Dancing Dolphin
+Argosian-run nightclub. _The_ hotspot for younger folks who aren't culturally insular. Fury even makes a point of stopping in for a beer occasionally, and "strongly encourages" PHX team members to go. 
+
+### The One-Eyed Snake
+
+Yes, the sign is a Goa'uld with an eyepatch. 
+
+Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
+
+### The Symposium
+Tollan-built, classrooms and lecture halls of various sizes around a fairly sterile plaza with a fountain. A permanent un-conference: anybody can sign up to give a talk or demonstration on anything. Super popular with the refugees, and the occasional Tok'ra. 
+
+# Around
+
+### The Beach
+There's pretty good fishing off the speedboat pier. You could also maybe talk the Navy guys into taking a boat out. Rumor has it they've been spearfishing too. 
+
+Also, the surfing is apparently excellent, according to Santoro. 
+
+### The Woods
+
+The neardeer are good hunting, and good eating. The Marines are explicitly not allowed to go off-base with anything but sidearms. They have *no idea* where the meat in the enlisted mess comes from - charity from the refugees? 
