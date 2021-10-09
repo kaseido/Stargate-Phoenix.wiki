@@ -25,7 +25,7 @@ Yes, the sign is a Goa'uld with an eyepatch.
 Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
 
 ### The Symposium
-Tollan-built, classrooms and lecture halls of various sizes around a fairly sterile plaza with a fountain. A permanent un-conference: anybody can sign up to give a talk or demonstration on anything. Super popular with the refugees, and the occasional Tok'ra. 
+Tollan-built, classrooms and lecture halls of various sizes around a fairly sterile plaza with a fountain. A permanent un-conference: anybody can sign up to give a talk or demonstration on anything. Super popular with the refugees, and the occasional Tok'ra. Nobody seems to come to the Tollan talks, even other Tollan. 
 
 # Around
 
