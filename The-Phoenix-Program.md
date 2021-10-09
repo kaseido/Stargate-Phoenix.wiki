@@ -45,7 +45,7 @@ P10		Archaeology/Linguistics: 1 Russian, 1 French, 1 Tok’ra, 1 Jaffa
 
 P11		Naval Operations: 1 SEAL, 1 US civilian construction/demolition, 2 French archaeologists
 
-			Pascal Beaumont, Michael Bundy, Anita Choquet, Derek Sanders
+			Pascal Beaumont, Michael Bundy, Anita Choquet, Derek Kim
 
 P12		Cavalry: 2 Cimmerians, 2 Simkarans, 2 Russians
 
