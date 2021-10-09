@@ -1,3 +1,11 @@
+# The Mountain
+
+Home to the science and engineering labs - anything that benefits from being close to the naquadah reactor. Fury keeps his office here. 
+
+Intended as a bomb shelter/redoubt, with room and supplies for all the refugees. 
+
+A few of the more squirelly or traditional Tok'ra live here, along with those scientists who just want to roll out of a bunk into their labs. And Goose, though he's down at the airfield a fair bit too. 
+
 # Camp Glenn
 
 ### The Officers Club
