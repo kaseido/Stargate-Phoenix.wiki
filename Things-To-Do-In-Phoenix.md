@@ -8,6 +8,12 @@ A few of the more squirelly or traditional Tok'ra live here, along with those sc
 
 # Camp Glenn
 
+### Base Housing
+
+Like most American military bases, looks like a Midwestern suburban neighborhood circa 1980, except still smelling of paint. The P-teams are spread out across a couple blocks, interspersed with single-family housing for the officers. 
+
+Quite reasonably, the Marine barracks are far, far away. 
+
 ### The Officers Club
 Tumbleweeds. 
 
