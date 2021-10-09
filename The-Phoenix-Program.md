@@ -43,7 +43,7 @@ P10		Archaeology/Linguistics: 1 Russian, 1 French, 1 Tok’ra, 1 Jaffa
 
 			Shi’vol, Lev Valentinov Danilovich, Jacques Allaire, Fadrisi/Issa
 
-P11		Naval Operations: 1 SEAL, 1 French civilian construction/demolition, 1 French archaeologist, 1 US archaeologist)
+P11		Naval Operations: 1 SEAL, 1 French civilian construction/demolition, 1 French archaeologist, 1 US archaeologist
 
 			Pascal Beaumont, Michel Brassard, Anita Choquet, Derek Sanders
 
