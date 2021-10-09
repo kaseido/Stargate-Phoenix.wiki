@@ -49,7 +49,7 @@ Tollan-built, classrooms and lecture halls of various sizes around a fairly ster
 ### The Beach
 There's pretty good fishing off the speedboat pier. You could also maybe talk the Navy guys into taking a boat out. Rumor has it they've been spearfishing too. 
 
-Also, the surfing is apparently excellent, according to Santoro. 
+Also, the surfing is apparently excellent, according to Col. Santoro. 
 
 ### The Woods
 
