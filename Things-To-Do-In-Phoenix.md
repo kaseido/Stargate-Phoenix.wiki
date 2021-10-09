@@ -53,4 +53,4 @@ Also, the surfing is apparently excellent, according to Santoro.
 
 ### The Woods
 
-The neardeer are good hunting, and good eating. The Marines are explicitly not allowed to go off-base with anything but sidearms. They have *no idea* where the meat in the enlisted mess comes from - charity from the refugees? 
+The neardeer are good hunting, and good eating. The Marines are explicitly not allowed to go off-base with anything but sidearms. They have *no idea* where the meat in the enlisted mess comes from - charity from the refugees? And no, Sergeant Wingo _cannot_ joint the scout cavalry: it does not qualify as "connecting with his ancestral heritage," even if he was, as claimed, a Mongolian horse-girl in a past life. Besides, everyone knows he's Irish. 
