@@ -41,7 +41,7 @@ P9		Civil/Heavy Engineering: 2 British engineers, 1 Tollan, 1 Jaffa
 
 P10		Archaeology/Linguistics: 1 Russian, 1 French, 1 Tok’ra, 1 Jaffa
 
-			Shi’vol, Lev Valentinov Danilovich, Jacques Allaire, Fadrisi/Issa
+			Shi’vol, Lev Danilovich Valentinov, Jacques Allaire, Fadrisi/Issa
 
 P11		Naval Operations: 1 SEAL, 1 US civilian construction/demolition, 2 French archaeologists
 
