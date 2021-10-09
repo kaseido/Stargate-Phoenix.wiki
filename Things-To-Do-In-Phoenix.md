@@ -9,6 +9,9 @@ Open 16 hours a day. There's a petition on a clipboard by the hearing protectors
 ### The Enlisted Mess
 Strange, that there's no sailors or airmen eating with the Marines...
 
+### The Non-Denominational Chapel
+There isn't one on the other side of the river: some of the Jaffa have expressed sentiments against the construction of temples to anyone's gods. This led to quite a few meetings about establishing a fire brigade. Also, turns out Captain Tarkowski can _shout._
+
 # Danvers Air Base
 
 The zoomies publicize the flight schedule. The X-302s always draw a good crowd. They lay on a good spread after the missions, too, and firmly deny there's a secret astronaut's-wings-only speakeasy. Though Senator Glenn and Colonel O'Neill did seem exceptionally chipper after their inspection visit... 
