@@ -62,10 +62,11 @@ Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build 
 ### MetaMorphosis Tattoos
 Absolute state of the art Tau'ri tattoos and removal, but with Cimmerians and a Jaffa on staff. 
 
+The shop used to be located in Coronado, CA, but was encouraged to relocate. There's several rumors about who did the encouraging, all unlikely. 
+
 Removal is a big business with the Jaffa - but the staff has been talking some, particularly Morrigan's and Kali's, into building them into elaborate artwork. There's some amazing Kali skull and flowers designs around. 
 
 The Marines are big customers, and the Cimmerians in particular excel at upselling them into quality work. Rumor has it Major Bricken is working on something elaborate - but that might just be because he's frequently by for quality and safety inspections. 
-
 
 
 ### The Symposium
