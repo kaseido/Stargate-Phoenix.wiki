@@ -60,7 +60,7 @@ Yes, the sign is a Goa'uld with an eyepatch.
 Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
 
 ### MetaMorphosis Tattoos
-Absolute state of the art Tau'ri tattoos and removal, but with Cimmerians and a Jaffa on staff. 
+Absolute state of the art Tau'ri tattoos and removal, but with Cimmerians trained up and working alongside the Tau'ri. 
 
 The shop used to be located in Coronado, CA, but was encouraged to relocate. There's several rumors about who did the encouraging, all unlikely. 
 
