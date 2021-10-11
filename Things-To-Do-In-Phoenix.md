@@ -59,6 +59,14 @@ Yes, the sign is a Goa'uld with an eyepatch.
 
 Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
 
+### The Garuda
+
+Started as a very exclusive officers club for Jiten'dra's ex-Kali Jaffa. They've opened up a bit, but definitely have their own notions of caste/social class who they consider worth letting in. Interestingly, that doesn't seem to include the ex-Apophis/Heru'ur Jaffa. 
+
+### The Gateway to Kheb
+
+The primary Jaffa hangout. Very warrior-bar. Non-Jaffa tolerated if you look like you can handle yourself. Almost exclusively Apophis/Heru'ur ex'es, though. 
+
 ### MetaMorphosis Tattoos
 Absolute state of the art Tau'ri tattoos and removal, but with Cimmerians trained up and working alongside the Tau'ri. 
 
