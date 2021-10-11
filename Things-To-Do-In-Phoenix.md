@@ -45,6 +45,7 @@ The zoomies publicize the flight schedule: the X-302s always draw a good crowd. 
 # Haven
 
 ### The Stables
+_(counts as a Facility per p.78, offering +1 Animal Handling for the duration of a mission)_
 
 Ever wanted to learn Mongolian horse-archery? 
 
