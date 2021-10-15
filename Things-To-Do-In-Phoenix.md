@@ -58,7 +58,7 @@ Argosian-run nightclub. _The_ hotspot for younger folks who aren't culturally in
 
 Yes, the sign is a Goa'uld with an eyepatch. 
 
-Run by a Jaffa named Tri'tac, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
+Run by a Jaffa named Ceredig, but not particulary a Jaffa bar. How do you build an insta-dive? It's quite an accomplishment. Not exactly a rough crowd, but definitely seedy. Do NOT sit at the back corner table. Just don't. 
 
 ### The Garuda
 
