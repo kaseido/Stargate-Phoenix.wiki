@@ -20,4 +20,6 @@ _Totally_ only for use by the Marines.
 
 # Rules
 
-* The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. They're all capable of improvement, by PCs only. 
+* The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. Along with the Motorpool, contra the book, they all add +1 to DRIVE checks. 
+
+They're all capable of improvement, by PCs only. 
