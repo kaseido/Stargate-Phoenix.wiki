@@ -14,4 +14,4 @@ Plots
 
 [Homebrew](https://github.com/kaseido/Stargate-Phoenix/wiki/Homebrew)
 
-Episode List
+[Episode List](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-List)
