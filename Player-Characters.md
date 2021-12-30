@@ -20,15 +20,27 @@ Assume Base Kit (p. 58) MINUS uniforms and Longarm, PLUS Pan-Cultural Wardrobe x
 Personal Loadout of 6 (BRV) or 8 (TACV) plus STR 
 
 ## Chol'rik
+
 Ma'tok Bulk 2
+
 ## Liora Shepard
+
 Sidearm Bulk 1
+
 Shortblade Bulk 1
+
 ## Synnove
+
 Sidearm Bulk 1
+
 Shortblade Bulk 1
+
 Engineering Kit Bulk 1
+
 ## Tyche
+
 Sidearm Bulk 1
+
 Shortblade Bulk 1
+
 Research Kit Bulk 1
