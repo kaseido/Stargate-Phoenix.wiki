@@ -20,10 +20,12 @@ _Totally_ only for use by the Marines.
 
 # Rules
 
+## Facilities Bonuses
+
 * The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. Along with the Motorpool, contra the book, they all add +1 to DRIVE, ENGINEERING, or ANIMAL HANDLING checks, not vehicle AC. 
 
 * All bars, nightclubs, etc. give the "Rec Hall" bonus per p.78. 
 
-They're all capable of improvement, by PCs only, or under PC direction/contracting. 
+* All facilities are capable of improvement, by PCs only, or under PC direction/contracting. 
 
-* Disarming traps/dismantling devices uses ENGINEERING, not DEX. 
+## Disarming traps/dismantling devices uses ENGINEERING, not DEX. 
