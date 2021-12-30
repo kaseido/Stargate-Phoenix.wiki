@@ -15,10 +15,20 @@ Has no idea why the USAF has started requisitioning a rather peculiar slate of p
 ## Tyche
 
 # Team Loadouts
-Assume Base Kit (p. 58) MINUS uniforms and Longarm, PLUS Culturally Appropriate Clothing x3 and Bullet Resistant Vest
-Personal Loadout of 6 (BRV) or 8 (TACV) plus STR
+Assume Base Kit (p. 58) MINUS uniforms and Longarm, PLUS Pan-Cultural Wardrobe x3 
+
+Personal Loadout of 6 (BRV) or 8 (TACV) plus STR 
 
 ## Chol'rik
+Ma'tok Bulk 2
 ## Liora Shepard
+Sidearm Bulk 1
+Shortblade Bulk 1
 ## Synnove
+Sidearm Bulk 1
+Shortblade Bulk 1
+Engineering Kit Bulk 1
 ## Tyche
+Sidearm Bulk 1
+Shortblade Bulk 1
+Research Kit Bulk 1
