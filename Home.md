@@ -6,7 +6,7 @@
 
 Allies
 
-Enemies
+[Enemies](https://github.com/kaseido/Stargate-Phoenix/wiki/Enemies)
 
 Plots
 
