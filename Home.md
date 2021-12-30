@@ -8,7 +8,7 @@ Allies
 
 [Enemies](https://github.com/kaseido/Stargate-Phoenix/wiki/Enemies)
 
-Plots
+[Plots](https://github.com/kaseido/Stargate-Phoenix/wiki/Plots)
 
 [Canon/Worldbuilding](https://github.com/kaseido/Stargate-Phoenix/wiki/Canon-Worldbuilding)
 
