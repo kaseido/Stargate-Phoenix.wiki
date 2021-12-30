@@ -28,4 +28,6 @@ _Totally_ only for use by the Marines.
 
 * All facilities are capable of improvement, by PCs only, or under PC direction/contracting. 
 
-## Disarming traps/dismantling devices uses ENGINEERING, not DEX. 
+## Engineering
+
+* Disarming traps/dismantling devices uses ENGINEERING, not DEX. 
