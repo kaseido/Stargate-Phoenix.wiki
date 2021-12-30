@@ -11,3 +11,14 @@ Master negotiator with a specialty in hot zones and high pressure among the Isra
 Has no idea why the USAF has started requisitioning a rather peculiar slate of people and materials, but it's not like that's ever stopped her before.
 
 ## Synnove
+
+## Tyche
+
+# Team Loadouts
+Assume Base Kit (p. 58) MINUS uniforms and Longarm, PLUS Culturally Appropriate Clothing x3 and Bullet Resistant Vest
+Personal Loadout of 6 (BRV) or 8 (TACV) plus STR
+
+## Chol'rik
+## Liora Shepard
+## Synnove
+## Tyche
