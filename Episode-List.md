@@ -6,4 +6,6 @@
 
 * Episode One: The Trust Fall
 
+* Episode Zero: Power Point
+
 * [Introduction](https://github.com/kaseido/Stargate-Phoenix/wiki/Introduction)
