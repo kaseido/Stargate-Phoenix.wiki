@@ -23,11 +23,18 @@ Personal Loadout of 6 (BRV) or 8 (TACV) plus STR
 
 Ma'tok Bulk 2
 
+his full mission kit in a tac vest includes his staff weapon, a sidearm, a camo kit, a tactical radio, a multi-tool, 100 meters of rope, five days of MREs, three bricks of C4 and corresponding detonators. When he's dressing down in something he can wear under local clothing, he leaves the C4 and the MREs at home.
+
+An iPod, so he's always got twenty gigs of music and audiobooks on him.
+
+
 ## Liora Shepard
 
 Sidearm Bulk 1
 
 Shortblade Bulk 1
+
+In odds and ends: a watch - there are a couple she wears with different outfits, but her clear favorite is a rather battered G-Shock that was originally a gift from her uncle to her father - a wallet with ID and some Tau'ri currency, and a small ring of keys (since grabbing the keys on the way out the door is a habit and there are so much more serious things to think about than the fact that everything the keys open is multiple light-years away).
 
 ## Synnove
 
@@ -36,6 +43,16 @@ Sidearm Bulk 1
 Shortblade Bulk 1
 
 Engineering Kit Bulk 1
+
+She also keeps goggles on hand and a mask (fumes are a real thing in her line of work.)  There's a couple reels of wire and wire snips. WD-40 and duct tape are there. A couple files (metal and nail).  A mechanical fire starter.   A bit of black chalk and white chalk that she keeps in little cases. 
+
+Knife, boxer cutter and razor. Grenades (4 frag, 1 smoke, 1 flashbang).  Someone recently introduced her to compressed air and she is HERE FOR IT.
+
+Several handkerchiefs - plain, non embroidered.  Snacks. A packet of tea and a couple empty cloth teabags. A roll of twine and a large eye upholstery needle. A yard or so of blue ribbon.  An unlined notebook and pencil. There's a compact with a mirror that she usually brings along.  
+
+She has an assortment of things that she's found tend to be useful for repairing a gate or DHD.  
+
+Clothing wise, she usually goes for localish clothing with a split skirt which buttons into pants. (Sidenote, I deeply want a pair of these for myself).  She only tac vests if given a reason to do so.
 
 ## Tyche
 
