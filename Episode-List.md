@@ -4,11 +4,11 @@
 
 * [Episode 3: Cleanup On Aisle P4Y-381](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-3:-Cleanup-On-Aisle-P4Y-381)
 
-* [Episode Two: Swap Meet, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Two:-Swap-Meet,-Part-2)
+* [Episode 2: Swap Meet, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Two:-Swap-Meet,-Part-2)
 
-* [Episode Two: Swap Meet, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Two:-Swap-Meet,-Part-1)
+* [Episode 2: Swap Meet, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Two:-Swap-Meet,-Part-1)
 
-* Episode One: The Trust Fall
+* Episode 1: The Trust Fall
 
 * Episode Zero: Power Point
 
