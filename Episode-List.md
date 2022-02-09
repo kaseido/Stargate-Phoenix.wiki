@@ -1,6 +1,6 @@
-* [Episode 5: The Airing of Grievances, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-5:-The-Airing-of-Grievances,-Part-1)
+* [Episode 5: The Airing of Grievances, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-5:-The-Airing-of-Grievances,-Part-1)
 
-* [Episode 4: Ice Is My Life](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-4:-Ice-Is-My-Life)
+* [Episode 4: Ice Is My Life](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-4:-Ice-Is-My-Life)
 
 * [Episode 3: Cleanup On Aisle P4Y-381](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-3:-Cleanup-On-Aisle-P4Y-381)
 
