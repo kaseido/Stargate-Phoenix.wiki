@@ -1,3 +1,5 @@
+* [Stargate Episode 5: The Airing of Grievances, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-5:-The-Airing-of-Grievances,-Part-2)
+
 * [Episode 5: The Airing of Grievances, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-5:-The-Airing-of-Grievances,-Part-1)
 
 * [Episode 4: Ice Is My Life](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-4:-Ice-Is-My-Life)
