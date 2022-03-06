@@ -18,7 +18,7 @@ _Totally_ only for use by the Marines.
 
 ### [Blackberry 5810](https://www.pcmag.com/archive/rim-blackberry-5810-not-so-convenient-combo-communicator-26828)
 
-SMS text, email (@phoenixbase.mil), phone (so long as you have your headset plugged in)
+SMS text, email (@phoenixbase.mil), phone (so long as you have your single earbud plugged in)
 
 
 
