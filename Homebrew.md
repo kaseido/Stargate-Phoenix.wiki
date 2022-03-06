@@ -20,6 +20,11 @@ _Totally_ only for use by the Marines.
 
 SMS text, email (@phoenixbase.mil), phone (so long as you have your single earbud plugged in)
 
+### MK V Special Operations Craft
+Statted for one NPC skipper, must have GUNNERY proficiency to use the 4 linked autocannon. 4 NPC gunners: once below 1/2 HP, that gun falls out of use unless covered by a PC, who loses half cover bonus. 
+
+Provides half cover to non-gunners. Carries 1 inflatable boat, stats per game manual. 
+
 
 
 # Rules
