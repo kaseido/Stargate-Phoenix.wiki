@@ -1,6 +1,6 @@
 * [Episode 6: When I Lay My Vengeance](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-6:-When-I-Lay-My-Vengeance)
 
-* [Stargate Episode 5: The Airing of Grievances, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-5:-The-Airing-of-Grievances,-Part-2)
+* [Episode 5: The Airing of Grievances, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-5:-The-Airing-of-Grievances,-Part-2)
 
 * [Episode 5: The Airing of Grievances, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-5:-The-Airing-of-Grievances,-Part-1)
 
