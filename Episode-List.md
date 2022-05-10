@@ -1,3 +1,5 @@
+* [Episode Seven: On A Stick](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Seven:-On-A-Stick)
+
 * [Episode 6: When I Lay My Vengeance](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-6:-When-I-Lay-My-Vengeance)
 
 * [Episode 5: The Airing of Grievances, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Stargate-Episode-5:-The-Airing-of-Grievances,-Part-2)
