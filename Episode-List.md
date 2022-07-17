@@ -1,3 +1,5 @@
+* [Episode Eight: Building A Better Squidboi, Part Three](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-Three)
+
 * [Episode Eight: Building A Better Squidboi, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-2)
 
 * [Episode Eight: Building A Better Squidboi, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-1)
