@@ -1,6 +1,6 @@
 * [Episode Nine: Buzkashi, Part 1](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Nine:-Buzkashi,-Part-1)
 
-* [Episode Eight: Building A Better Squidboi, Part Three](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-Three)
+* [Episode Eight: Building A Better Squidboi, Part 3](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-Three)
 
 * [Episode Eight: Building A Better Squidboi, Part 2](https://github.com/kaseido/Stargate-Phoenix/wiki/Episode-Eight:-Building-A-Better-Squidboi,-Part-2)
 
