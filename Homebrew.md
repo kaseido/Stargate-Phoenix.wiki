@@ -31,7 +31,7 @@ Provides half cover to non-gunners. Carries 4 inflatable boats, 1 ready to go, s
 
 ## Facilities Bonuses
 
-* The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. Along with the Motorpool, contra the book, they all add +1 to DRIVE, ENGINEERING, or ANIMAL HANDLING checks, not vehicle AC. 
+* The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. Along with the Motorpool, contra the book, they all add +1 to PILOT, ENGINEERING, or ANIMAL HANDLING checks, not vehicle AC. 
 
 * All bars, nightclubs, etc. give the "Rec Hall" bonus per p.78. 
 
