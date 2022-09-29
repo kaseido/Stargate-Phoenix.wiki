@@ -33,9 +33,11 @@ Provides half cover to non-gunners. Carries 4 inflatable boats, 1 ready to go, s
 
 * The Stables, Dock, and X-302 Hangar all offer Facilities bonuses per p. 78. Along with the Motorpool, contra the book, they all add +1 to PILOT, ENGINEERING, or ANIMAL HANDLING checks, not vehicle AC. 
 
-* All bars, nightclubs, etc. give the "Rec Hall" bonus per p.78. 
+* All bars, nightclubs, etc. give the "Rec Hall" bonus, now at +2 to a chosen Charisma skill. 
 
-* All facilities are capable of improvement, by PCs only, or under PC direction/contracting. 
+* Armory now at +2 to Ranged Damage rolls. 
+
+* Firing Range now at +2 Ranged Attack rolls. 
 
 ## Engineering
 
