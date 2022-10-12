@@ -42,3 +42,7 @@ Provides half cover to non-gunners. Carries 4 inflatable boats, 1 ready to go, s
 ## Engineering
 
 * Disarming traps/dismantling devices uses ENGINEERING, not DEX. 
+
+## Swimming
+
+Everyone has a 3 meter swim speed. Dive School or scuba proficiency continues to add the 6m speed with gear equipped. 
