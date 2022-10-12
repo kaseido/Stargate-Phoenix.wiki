@@ -1,5 +1,10 @@
 # Items
 
+### Tranq Guns
+
+* Mark I: Sidearm, 1d4+2 Exhaustion damage
+* Mark II: Sidearm, 20d4 Poison damage
+
 ### M-16 Rifle
 
 Standard US military assault rifle. 
@@ -46,7 +51,3 @@ Provides half cover to non-gunners. Carries 4 inflatable boats, 1 ready to go, s
 ## Swimming
 
 Everyone has a 3 meter swim speed. Dive School or scuba proficiency continues to add the 6m speed with gear equipped. 
-
-## Grenades
-
-6d6+2d6
